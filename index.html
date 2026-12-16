@@ -6874,7 +6874,7 @@ function symmetrieAufgabe(stufe) {
 function feldSymmetrie() {
   const sy = stand.aufgabe;
   const klickbar = sy.achse === 'waagerecht'
-    ? (x, y) => y < sy.zeilen / 2
+    ? (x, y) => y >= sy.zeilen / 2      // y zaehlt von unten, die Vorlage liegt unten
     : (x) => x >= sy.spalten / 2;
   if (sy.achse === 'punkt') {
     return `<p class="aufgabentext">Drehe die Figur um den orangen Punkt einmal halb herum.
